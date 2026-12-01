@@ -1,14 +1,24 @@
 {
   "certificates": [
     {
-      "title": "ISO 9001:2015",
-      "description": "Quality management system certificate.",
+      "title": "FEV",
+      "description": "High Altitiude Engine Test Laboratory.",
       "image": "https://raw.githubusercontent.com/mindong1958-dev/genspec-content/main/iso1.jpg"
     },
     {
       "title": "ISO 14001:2015",
       "description": "Environmental management system certificate.",
       "image": "https://raw.githubusercontent.com/mindong1958-dev/genspec-content/main/iso2.jpg"
+    },
+    {
+      "title": "International Cooperation",
+      "description": "International Science & Technology Cooperation Base.",
+      "image": "https://raw.githubusercontent.com/mindong1958-dev/genspec-content/main/iso3.bmp"
+    },
+    {
+      "title": "Certificate of Authorization",
+      "description": "ShenZhen Stamford Electric Power Equipment Co.,LTD",
+      "image": "https://raw.githubusercontent.com/mindong1958-dev/genspec-content/main/iso4.jpg"
     }
   ]
 }
