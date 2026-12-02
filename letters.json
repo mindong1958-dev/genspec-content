@@ -24,5 +24,23 @@
       "file": "https://raw.githubusercontent.com/mindong1958-dev/genspec-content/main/Agreement_letter_Pump.docx",
       "preview": "https://raw.githubusercontent.com/mindong1958-dev/genspec-content/main/Agreement_letter_Pump.pdf"
     }
+      {
+      "title": "Warrenty Letter",
+      "description": "This is Sample letter you must edited before making it offical.",
+      "file": "https://raw.githubusercontent.com/mindong1958-dev/genspec-content/main/Warrenty_letter.docx",
+      "preview": "https://raw.githubusercontent.com/mindong1958-dev/genspec-content/main/Warrenty_letter.pdf"
+    },
+      {
+      "title": "Authorization",
+      "description": "This is Sample letter you must edited before making it offical.",
+      "file": "https://raw.githubusercontent.com/mindong1958-dev/genspec-content/main/Letter_of_Authorization.docx",
+      "preview": "https://raw.githubusercontent.com/mindong1958-dev/genspec-content/main/Letter_of_Authorization.pdf"
+    },
+      {
+      "title": "Way Bill",
+      "description": "This is Sample letter you must edited before making it offical.",
+      "file": "https://raw.githubusercontent.com/mindong1958-dev/genspec-content/main/WAYBILL & DELIVERY NOTE.docx",
+      "preview": "https://raw.githubusercontent.com/mindong1958-dev/genspec-content/main/WAYBILL & DELIVERY NOTE.pdf"
+    }
   ]
 }
