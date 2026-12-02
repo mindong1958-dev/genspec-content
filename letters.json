@@ -1,16 +1,16 @@
 {
   "letters": [
     {
-      "title": "Performa Invoice",
+      "title": "Performa Invoice For Generator",
       "description": "This is Sample letter you must edited before making it offical.",
-      "file": "https://raw.githubusercontent.com/mindong1958-dev/genspec-content/main/Performa Invoice.docx",
-      "preview": "https://raw.githubusercontent.com/mindong1958-dev/genspec-content/main/Performa Invoice.pdf"
+      "file": "https://raw.githubusercontent.com/mindong1958-dev/genspec-content/main/Performa_Invoice_Gen.docx",
+      "preview": "https://raw.githubusercontent.com/mindong1958-dev/genspec-content/main/Performa_Invoice_Gen.pdf"
     },
     {
-      "title": "Agreement",
+      "title": "Agreement For Generator",
       "description": "This is Sample letter you must edited before making it offical.",
-      "file": "https://raw.githubusercontent.com/mindong1958-dev/genspec-content/main/Agreement_letter.docx",
-      "preview": "https://raw.githubusercontent.com/mindong1958-dev/genspec-content/main/Agreement_letter.pdf"
+      "file": "https://raw.githubusercontent.com/mindong1958-dev/genspec-content/main/Agreement_letter_Gen.docx",
+      "preview": "https://raw.githubusercontent.com/mindong1958-dev/genspec-content/main/Agreement_letter_Gen.pdf"
     }
   ]
 }
