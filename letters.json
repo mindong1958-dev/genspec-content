@@ -1,0 +1,16 @@
+{
+  "letters": [
+    {
+      "title": "Performa Invoice",
+      "description": "This is Sample letter you must edited before making it offical.",
+      "file": "https://raw.githubusercontent.com/mindong1958-dev/genspec-content/main/Performa Invoice.docx",
+      "preview": "https://raw.githubusercontent.com/mindong1958-dev/genspec-content/main/Performa Invoice.pdf"
+    },
+    {
+      "title": "Agreement",
+      "description": "This is Sample letter you must edited before making it offical.",
+      "file": "https://raw.githubusercontent.com/mindong1958-dev/genspec-content/main/Agreement_letter.docx",
+      "preview": "https://raw.githubusercontent.com/mindong1958-dev/genspec-content/main/Agreement_letter.pdf"
+    }
+  ]
+}
