@@ -1,1 +1,18 @@
 
+{
+  "blocks": [
+    {
+      "type": "image",
+      "url": "https://raw.githubusercontent.com/mindong1958-dev/genspec-content/main/about_workshop.jpg",
+      "text": "Our assembly workshop"
+    },
+    {
+      "type": "heading",
+      "text": "About CE Power"
+    },
+    {
+      "type": "text",
+      "text": "Since its establishment on June 27, 2025, CE Electrical Equipment Manufacturing PLC has played a vital role in Ethiopia’s industrial sector by specializing in the assembly of top-tier generator sets and water pumps. Built on a strong commitment to excellence, the company is well known for both the durability of its products and its dependable after-sales support."
+    }
+  ]
+}
