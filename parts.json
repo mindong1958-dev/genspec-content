@@ -1,1 +1,30 @@
 
+{
+  "parts": [
+    {
+      "name": "ALTERNATOR(DINAMO)",
+      "number": "JX0818",
+      "category": "ELECTRICAL",
+      "fits": "KOFO R6110ZLDS, Yuchai YC6B",
+      "status": "In stock",
+      "image": "https://raw.githubusercontent.com/mindong1958-dev/genspec-content/main/DINAMO.jpg"
+    },
+    {
+      "name": "STARTER MOTOR",
+      "number": "12 V",
+      "category": "ELECTRICAL"",
+      "fits": "Yunnei YN4100",
+      "status": "On order",
+      "image": "https://raw.githubusercontent.com/mindong1958-dev/genspec-content/main/STARTER_MOTOR.jpg"
+    },
+
+      {
+      "name": "Fuel PUMP",
+      "number": "FS1280",
+      "category": "MECHANICAL",
+      "fits": "Yunnei YN4100",
+      "status": "On order",
+      "image": "https://raw.githubusercontent.com/mindong1958-dev/genspec-content/main/Fuel_PUMP.jpg"
+    }
+  ]
+}
